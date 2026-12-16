@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+build/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+coverage/
+.agents/
+.claude/
+.windsurf/
