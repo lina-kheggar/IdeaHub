@@ -1,25 +1,36 @@
 IdeaHub:
-A platform to share ideas and discover projects.
+A platform to share ideas, discover projects, and connect with a creative community.
+
+🛠️ Tech Stack:
 
 Frontend:
 - Next.js
 - React
 - TypeScript
 
-cd frontend
-npm install
-npm run dev
-
 Backend:
 - NestJS
 - Prisma
 - SQLite
 
+🚀 Getting Started:
+
+1. Clone the Repository:
+git clone https://github.com/lina-kheggar/IdeaHub.git
+cd IdeaHub
+
+3. Run the Frontend:
+cd frontend
+npm install
+npm run dev
+
+4. Run the Backend:
+Open a new terminal:
 cd backend
 npm install
 npm run start:dev
 
-Features:
+✨ Features:
 - User authentication
-- Share ideas
+- Share and explore ideas
 - Vote and comment
