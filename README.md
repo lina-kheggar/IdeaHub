@@ -17,27 +17,18 @@ Backend:
 🚀 Getting Started:
 
 1. Clone the Repository:
-
 git clone https://github.com/lina-kheggar/IdeaHub.git
-
 cd IdeaHub
 
-3. Run the Frontend:
-
+2. Run the Frontend:
 cd frontend
-
 npm install
-
 npm run dev
 
-5. Run the Backend:
-
+3. Run the Backend:
 Open a new terminal:
-
 cd backend
-
 npm install
-
 npm run start:dev
 
 ✨ Features:
